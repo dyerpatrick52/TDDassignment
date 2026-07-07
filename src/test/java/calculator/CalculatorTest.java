@@ -3,6 +3,7 @@ package calculator;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 
 class CalculatorTest {
 
@@ -41,5 +42,14 @@ class CalculatorTest {
     @Test
     void dividesEvenly() {
         assertEquals(5, calculator.divide(10, 2));
+    }
+
+    @Test
+    void throwsClearErrorOnDivideByZero() {
+        ArithmeticException exception = assertThrows(
+                ArithmeticException.class,
+                () -> calculator.divide(10, 0)
+        );
+        assertEquals("Cannot divide by zero", exception.getMessage());
     }
 }
