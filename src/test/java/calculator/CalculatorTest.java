@@ -27,4 +27,14 @@ class CalculatorTest {
     void subtractsLargerFromSmallerYieldsNegative() {
         assertEquals(-2, calculator.subtract(3, 5));
     }
+
+    @Test
+    void multipliesTwoPositiveNumbers() {
+        assertEquals(20, calculator.multiply(4, 5));
+    }
+
+    @Test
+    void multiplyingByZeroYieldsZero() {
+        assertEquals(0, calculator.multiply(4, 0));
+    }
 }
