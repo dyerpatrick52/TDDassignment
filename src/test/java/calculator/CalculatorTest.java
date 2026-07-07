@@ -17,4 +17,14 @@ class CalculatorTest {
     void addsNegativeAndPositiveNumber() {
         assertEquals(1, calculator.add(-2, 3));
     }
+
+    @Test
+    void subtractsSmallerFromLarger() {
+        assertEquals(2, calculator.subtract(5, 3));
+    }
+
+    @Test
+    void subtractsLargerFromSmallerYieldsNegative() {
+        assertEquals(-2, calculator.subtract(3, 5));
+    }
 }
