@@ -37,4 +37,9 @@ class CalculatorTest {
     void multiplyingByZeroYieldsZero() {
         assertEquals(0, calculator.multiply(4, 0));
     }
+
+    @Test
+    void dividesEvenly() {
+        assertEquals(5, calculator.divide(10, 2));
+    }
 }
